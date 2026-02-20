@@ -1,0 +1,18 @@
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n;
+    string s;
+
+    cin >> n >> s;
+
+    if(s.find('B') != string::npos)
+        cout << "YES";
+    else
+        cout << "NO";
+
+    return 0;
+}
